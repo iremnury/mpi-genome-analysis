@@ -23,5 +23,3 @@ The course runs agreed for all eight motifs across 120 records. For example, the
 ## Credits
 
 İremnur Yıldız and Yiğit Özel · Boğaziçi University · CMPE 300 · Fall 2026
-
-İremnur implemented the dynamic task pool, integrated it into the shared program and checked the results against a serial implementation. Yiğit implemented both pipeline variants, including packet distribution, termination and result aggregation.
